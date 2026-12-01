@@ -29,7 +29,6 @@ def parse_date_to_iso(s):
     return None
 
 SQLITE_PATH = "db/inventario.db"
-#PG_URL = os.environ["postgresql://postgres.leuoyctpmdzjsfflgweh:[Gand156638919?.]@aws-1-us-east-1.pooler.supabase.com:5432/postgres"]  # pega aquí el URL de Supabase
 PG_URL = os.environ["PG_URL"]
 def main():
     sconn = sqlite3.connect(SQLITE_PATH)
